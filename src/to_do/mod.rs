@@ -17,3 +17,12 @@ pub fn to_do_factory(item_type: &str, item_title: &str) -> Result<ItemTypes, &'s
         Err("this is not accepted")
     }
 }
+
+/// Builds a to-do item from a status string and a title.
+pub fn build_item_from_kind(kind: &str, title: &str) -> Result<ItemTypes, &'static str> {
+    match kind {
+        "pending" => Ok(ItemTypes::Pending(Pending::new(title))),
+        "done" => Ok(ItemTypes::Done(Done::new(title))),
+        _ => Err("this is not accepted"),
+    }
+}
