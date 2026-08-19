@@ -105,3 +105,5 @@ Keycloak is used for user authentication and authorization.
     cargo run
     ```
     The application should now be running, typically accessible at `http://localhost:8000`.
+
+<!-- reindex trigger: lci-code-intelligence symbol-embedding correlation fix verification -->
